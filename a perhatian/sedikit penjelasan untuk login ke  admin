@@ -1,0 +1,7 @@
+untuk login ke halaman admin anda harus login sebagai karyawan,
+jika belum mempunyai akun kasir/barista maka registrasi terlebih dahulu dan tunggu manager menerima
+data akun tersebut. 
+
+data akun manager =
+username = manager
+password = 123

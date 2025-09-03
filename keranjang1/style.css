@@ -1,0 +1,117 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Arial', sans-serif;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  
+  /* Top bar (login area) */
+  .topbar {
+    background-color: #4B2E2E;
+  }
+  
+  .topbar .container {
+    display: flex;
+    justify-content: flex-end; 
+    align-items: center;       /* biar tombolnya rata tengah secara vertikal */
+  }
+  
+  
+  /* Main navbar */
+  .navbar {
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  }
+  
+  .logo img {
+    height: 50px;
+  }
+  
+  /* Navigation links */
+  .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 150px;
+  }
+  
+  .nav-links li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    position: relative;
+    padding-bottom: 5px;
+  }
+  
+  .nav-links li a.active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 2px;
+    width: 100%;
+    background-color: #4B2E2E;
+  }
+  
+  .actions {
+    display: flex;
+    gap: 10px;
+  }
+  
+ /* Actions (cart + order) */
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  border: 1px solid #4B2E2E;
+  color: #4B2E2E;
+  background-color: transparent;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.cart-btn {
+  font-size: 18px;
+  padding: 6px 10px;
+}
+
+.order-btn:hover,
+.login-btn:hover {
+  background-color: #4B2E2E;
+  color: #fff;
+}
+  
+  /* (login area) */
+  
+  .login-btn {
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: auto; /* Ini penting supaya tombol terdorong ke kanan */
+}
+
+  
+  
